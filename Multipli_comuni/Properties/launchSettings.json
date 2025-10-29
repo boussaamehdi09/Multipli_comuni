@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Multipli_comuni": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

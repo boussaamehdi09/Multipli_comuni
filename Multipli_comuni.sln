@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Multipli_comuni", "Multipli_comuni\Multipli_comuni.csproj", "{B4E32C6C-2DD9-4973-8E0A-958BC1E26EFF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4E32C6C-2DD9-4973-8E0A-958BC1E26EFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4E32C6C-2DD9-4973-8E0A-958BC1E26EFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4E32C6C-2DD9-4973-8E0A-958BC1E26EFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4E32C6C-2DD9-4973-8E0A-958BC1E26EFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B698DF16-E691-4AFD-BD39-6D5A44C0D2E4}
+	EndGlobalSection
+EndGlobal
